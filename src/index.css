@@ -1,13 +1,109 @@
+:root {
+  /* New Year — dark theme variables */
+  --bg-start: #00030a; /* deeper near-black midnight */
+  --bg-end: #02041a; /* deeper core midnight blue */
+  --bg-gradient: linear-gradient(180deg, var(--bg-start), var(--bg-end));
+
+  --text-color: #e6f0ff; /* frosty light */
+  --text-muted: rgba(230, 240, 255, 0.7);
+  --text-dark: #0b1220;
+
+  --card-bg: rgba(255, 255, 255, 0.04);
+  --card-bg-quiet: rgba(255, 255, 255, 0.02);
+  --overlay: rgba(2, 6, 23, 0.85);
+
+  --accent-gold: #ffd166; /* champagne gold */
+  --accent-green: #00b894; /* festive teal */
+  --danger: #ff4d6d;
+  --primary-blue: #60a5fa;
+  --link-color: #7dd3fc;
+  --card-hover-border: #ffd166;
+
+  --google-blue: #4285f4;
+  --google-green: #34a853;
+  --google-yellow: #fbbc05;
+  --google-red: #ea4335;
+
+  --input-bg: #0b1220;
+  --input-border: #22303f;
+  --box-shadow-light: 0 6px 20px rgba(96, 123, 250, 0.08);
+  --muted: #94a3b8;
+  --selected-bg: rgba(125, 211, 252, 0.06);
+  --panel-bg: #07122a;
+
+  /* subtle button variant that sits close to the background */
+  --button-muted: rgba(255, 255, 255, 0.03);
+  --button-muted-hover: rgba(255, 255, 255, 0.06);
+
+  /* Tree colors */
+  --trunk: #6b3e1e;
+  --leaf1: #123b1f;
+  --leaf2: #1b6b2f;
+  --leaf3: #2a8f4a;
+
+  /* Ornament colors */
+  --color-star: #ffd166;
+  --color-red: #ff6b6b;
+  --color-blue: #60a5fa;
+  --color-pink: #ff6bd6;
+  --color-gift: #ff8a65;
+  --color-snow: #dbeafe;
+  --color-candy: #ff7ab6;
+}
+
+/* New Year seasonal quick class — add `season-newyear` to <body> to bump festivity */
+body.season-newyear {
+  --accent-gold: #fff0b3; /* brighter celebration gold */
+  --link-color: #bde6ff;
+  --card-hover-border: #fff0b3;
+  --box-shadow-light: 0 8px 30px rgba(255, 208, 120, 0.12);
+  --panel-bg: linear-gradient(
+    135deg,
+    rgba(255, 232, 179, 0.04),
+    rgba(6, 11, 36, 0.4)
+  );
+  --sparkle: #ffd8a8;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
     monospace;
+}
+
+/* Arabic font (Cairo) — used when `lang="ar"` or `dir="rtl"` is active */
+html[lang="ar"],
+body[lang="ar"],
+[dir="rtl"] {
+  font-family: "Cairo", "Noto Naskh Arabic", system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Example seasonal overrides — add a class to <body> to switch themes */
+body.season-spring {
+  --bg-start: #e6fffa;
+  --bg-end: #e8f5e9;
+  --text-color: #1a1a2e;
+  --card-bg: rgba(26, 42, 30, 0.06);
+  --panel-bg: #eafcf0;
+  --accent-green: #8bc34a;
+}
+
+body.season-summer {
+  --bg-start: #fff3e0;
+  --bg-end: #ffe0b2;
+  --text-color: #1a1a2e;
+  --card-bg: rgba(0, 0, 0, 0.04);
+  --panel-bg: #fff5e6;
+  --accent-gold: #ffc107;
 }
